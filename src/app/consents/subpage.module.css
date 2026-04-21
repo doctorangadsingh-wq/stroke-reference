@@ -1,0 +1,50 @@
+.pageHeader{
+  padding: var(--space6) var(--space4) var(--space3);
+}
+.title{
+  margin: 0;
+  font-size: 20px;
+  font-weight: 850;
+  letter-spacing: -0.02em;
+}
+.subtitle{
+  margin: var(--space2) 0 0;
+  color: var(--mutedText);
+  font-size: 14px;
+  line-height: 1.35;
+}
+.backLink{
+  display: inline-block;
+  margin-top: var(--space2);
+  font-size: 13px;
+  font-weight: 750;
+  color: rgba(17, 24, 39, 0.76);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.stack{
+  display: grid;
+  gap: var(--space3);
+  padding: 0 var(--space4) var(--space6);
+}
+.stackBottom{
+  display: grid;
+  gap: var(--space3);
+  padding: 0 var(--space4) var(--space7);
+}
+.ul{
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: var(--space2);
+  color: rgba(17, 24, 39, 0.78);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.note{
+  margin-top: var(--space2);
+  color: rgba(17, 24, 39, 0.72);
+  font-size: 13px;
+  line-height: 1.4;
+}
+

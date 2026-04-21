@@ -1,0 +1,42 @@
+.header{
+  padding: var(--space6) var(--space4) var(--space3);
+}
+.banner{
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  border-radius: var(--radiusMd);
+  overflow: hidden;
+  border: 1px solid rgba(17, 24, 39, 0.08);
+  background: #ffffff;
+  box-shadow: var(--shadowSm);
+  margin-bottom: var(--space4);
+}
+.bannerImg{
+  object-fit: cover;
+}
+.title{
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.grid{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space3);
+  padding: 0 var(--space4) var(--space7);
+}
+.tileLink{
+  display: block;
+}
+.tileTitle{
+  font-weight: 750;
+  margin-bottom: var(--space1);
+}
+.tileDesc{
+  color: var(--mutedText);
+  font-size: 14px;
+  line-height: 1.35;
+}
+

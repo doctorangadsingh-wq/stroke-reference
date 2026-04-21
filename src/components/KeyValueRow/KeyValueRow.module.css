@@ -1,0 +1,20 @@
+.row{
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space3);
+  padding: var(--space2) 0;
+  border-bottom: 1px solid rgba(17, 24, 39, 0.06);
+}
+.row:last-child{
+  border-bottom: none;
+}
+.label{
+  font-weight: 750;
+  color: rgba(17, 24, 39, 0.78);
+}
+.value{
+  text-align: right;
+  font-weight: 800;
+}
+

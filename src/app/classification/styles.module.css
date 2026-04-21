@@ -1,0 +1,21 @@
+.pageHeader{
+  padding: var(--space6) var(--space4) var(--space3);
+}
+.title{
+  margin: 0;
+  font-size: 20px;
+  font-weight: 850;
+  letter-spacing: -0.02em;
+}
+.subtitle{
+  margin: var(--space2) 0 0;
+  color: var(--mutedText);
+  font-size: 14px;
+  line-height: 1.35;
+}
+.stack{
+  display: grid;
+  gap: var(--space3);
+  padding: 0 var(--space4) var(--space7);
+}
+

@@ -1,0 +1,15 @@
+.wrap{
+  padding: var(--space4) var(--space4) var(--space2);
+}
+.title{
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.subtitle{
+  margin-top: var(--space1);
+  font-size: 13px;
+  color: var(--mutedText);
+  line-height: 1.35;
+}
+

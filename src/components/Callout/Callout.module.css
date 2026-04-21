@@ -1,0 +1,29 @@
+.info, .warning, .danger{
+  border: 1px solid var(--border);
+  border-radius: var(--radiusMd);
+  padding: var(--space4);
+  box-shadow: var(--shadowSm);
+}
+.info{
+  background: rgba(47, 111, 237, 0.08);
+  border-color: rgba(47, 111, 237, 0.22);
+}
+.warning{
+  background: rgba(240, 180, 41, 0.14);
+  border-color: rgba(240, 180, 41, 0.3);
+}
+.danger{
+  background: var(--accentAlertBg);
+  border-color: rgba(225, 29, 72, 0.28);
+}
+.title{
+  font-weight: 850;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space2);
+}
+.body{
+  color: rgba(17, 24, 39, 0.86);
+  font-size: 14px;
+  line-height: 1.45;
+}
+

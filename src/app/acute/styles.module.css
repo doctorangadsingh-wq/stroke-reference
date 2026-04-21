@@ -1,0 +1,50 @@
+.pageHeader{
+  padding: var(--space6) var(--space4) var(--space3);
+}
+.title{
+  margin: 0;
+  font-size: 20px;
+  font-weight: 850;
+  letter-spacing: -0.02em;
+}
+.subtitle{
+  margin: var(--space2) 0 0;
+  color: var(--mutedText);
+  font-size: 14px;
+  line-height: 1.35;
+}
+.inlineLink{
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.stack{
+  display: grid;
+  gap: var(--space3);
+  padding: 0 var(--space4) var(--space7);
+}
+.cardTitle{
+  font-weight: 850;
+  margin-bottom: var(--space2);
+}
+.cardBody{
+  color: rgba(17, 24, 39, 0.78);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.rowBadges{
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space2);
+  margin: var(--space2) 0;
+}
+.note{
+  margin-top: var(--space2);
+  color: rgba(17, 24, 39, 0.72);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.kv{
+  margin-top: var(--space2);
+  margin-bottom: var(--space3);
+}
+
