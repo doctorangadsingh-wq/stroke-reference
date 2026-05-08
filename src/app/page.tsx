@@ -19,7 +19,7 @@ export default function HomePage() {
       <div className={styles.header}>
         <div className={styles.banner}>
           <Image
-            src="/images/title-banner.png"
+            src="/images/Banner.PNG"
             alt="Stroke Medicine Reference Tool"
             fill
             sizes="(max-width: 560px) 100vw, 560px"

@@ -10,8 +10,7 @@ export default function ClassificationPage() {
       </div>
 
       <div className={styles.stack}>
-        <ImagePlaceholder title="Bamford classification diagram (1)" src="/images/bamford1replacement.png" showHeader={false} />
-        <ImagePlaceholder title="Bamford classification diagram (2)" src="/images/bamford2.png" showHeader={false} />
+        <ImagePlaceholder title="Bamford classification diagram" src="/images/new%20Bamford.jpg" showHeader={false} />
       </div>
     </AppShell>
   );
